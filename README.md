@@ -1,6 +1,6 @@
 # Doctor Digital Packages — Landing Page
 
-Premium dark luxury landing page for Seamless Socials' Doctor Digital Packages offering. Built mobile-first, deploy-ready for Vercel.
+Premium dark luxury landing page for Scale Flow's Doctor Digital Packages offering. Built mobile-first, deploy-ready for Vercel.
 
 ## 🚀 Deploy to Vercel (3 minutes)
 
@@ -28,7 +28,7 @@ Premium dark luxury landing page for Seamless Socials' Doctor Digital Packages o
 
 4. **Custom domain (optional)**
    - In Vercel dashboard → Settings → Domains
-   - Add `doctors.seamlesssocials.in` or your own domain
+   - Add `scale-flow-sooty.vercel.app` or your own domain
 
 ### Method 2 — Drag & Drop (Fastest)
 - Go to [vercel.com/new](https://vercel.com/new)
@@ -70,5 +70,5 @@ All design tokens are CSS variables at the top of `<style>`. To change:
 
 ## 📞 Contact
 
-Faizan Khan · Founder, Seamless Socials
-+91 98737 21207 · Loni, Delhi NCR
+Faizan Khan · Founder, Scale Flow
++91 98737 21207 · Delhi
